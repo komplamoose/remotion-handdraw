@@ -1,0 +1,42 @@
+{
+  "sceneId": "scene-01",
+  "canvas": { "width": 1664, "height": 936 },
+  "storyBasis": "아침이 밝아오고, 사람이 침대에서 눈을 뜬다. 눈을 뜬 직후의 첫 행동이 하루를 결정한다는 도입부.",
+  "sceneDurationMs": 5400,
+  "elements": [
+    {
+      "id": "window-sun",
+      "label": "창문과 아침 해",
+      "sequence": 1,
+      "narrativeRole": "아침이라는 시간대를 세우는 장면 깔기",
+      "subtitle": "아침에 눈을 뜨면 가장 먼저 하는 일이 하루를 결정합니다.",
+      "type": "structure",
+      "region": { "x": 1161, "y": 204, "width": 368, "height": 408 },
+      "reveal": {
+        "direction": "top_to_bottom",
+        "startMs": 300,
+        "durationMs": 1800,
+        "maskPaddingPx": 22,
+        "protectedRegions": []
+      },
+      "handPath": { "start": [1345, 214], "end": [1345, 602], "easing": "easeInOut" }
+    },
+    {
+      "id": "person-waking",
+      "label": "침대에서 눈을 뜨는 사람",
+      "sequence": 2,
+      "narrativeRole": "이야기의 핵심 인물 등장",
+      "subtitle": "아침에 눈을 뜨면 가장 먼저 하는 일이 하루를 결정합니다.",
+      "type": "character",
+      "region": { "x": 112, "y": 224, "width": 628, "height": 526 },
+      "reveal": {
+        "direction": "top_to_bottom",
+        "startMs": 2300,
+        "durationMs": 2600,
+        "maskPaddingPx": 22,
+        "protectedRegions": []
+      },
+      "handPath": { "start": [426, 234], "end": [426, 740], "easing": "easeInOut" }
+    }
+  ]
+}

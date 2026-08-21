@@ -1,0 +1,57 @@
+{
+  "name": "remotion-handdraw",
+  "version": "0.1.0",
+  "description": "Animate raster line art being hand-drawn in Remotion. Complements @remotion/paths evolvePath(), which covers vector SVG only.",
+  "license": "MIT",
+  "keywords": [
+    "remotion",
+    "whiteboard",
+    "animation",
+    "hand-drawn",
+    "sketch",
+    "raster"
+  ],
+  "type": "module",
+  "main": "./dist/src/index.js",
+  "types": "./dist/src/index.d.ts",
+  "bin": {
+    "remotion-handdraw": "./dist/preprocess/cli.js"
+  },
+  "files": [
+    "dist",
+    "hand.png",
+    "ATTRIBUTION.md",
+    "README.md",
+    "LICENSE.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepare-assets": "tsx preprocess/cli.ts",
+    "example": "remotion studio example/index.ts",
+    "example:render": "remotion render example/index.ts Scene out/example.mp4",
+    "test": "node --import tsx --test preprocess/*.test.ts"
+  },
+  "dependencies": {
+    "sharp": "^0.34.0"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "remotion": ">=4"
+  },
+  "devDependencies": {
+    "@remotion/cli": "^4.0.514",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "react": "^19.0.0",
+    "remotion": "latest",
+    "tsx": "^4.0.0",
+    "typescript": "^5.6.0"
+  },
+  "author": "Boseok Kang",
+  "exports": {
+    ".": {
+      "types": "./dist/src/index.d.ts",
+      "default": "./dist/src/index.js"
+    }
+  }
+}

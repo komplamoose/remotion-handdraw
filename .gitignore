@@ -1,0 +1,6 @@
+node_modules/
+dist/
+out/
+example/public/auto/
+.DS_Store
+*.log
